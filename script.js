@@ -178,9 +178,9 @@ $('capsule').onclick = () => {
 // Sound / edit Spotify track IDs here
 // ==============================
 const tracks = [{
-        id: '1bYRmNYrXbzbLq1CEBZHRe', label: 'A Piece of You'
+        id: '5JESuE80fvausWHjcT9QVh', label: 'Aku Milikmu'
     }, {
-        id: '7BqBn9nzAq8spo5e7cZ0dJ', label: 'Just The Way You Are'
+        id: '50UV4C7PPsXGJT4PFIDDyc', label: 'Strawberry and Cigarettes'
     }, {
         id: '5y2ijHECwFYWqcAHKTZgzD', label: 'Risk It All'
     }];
